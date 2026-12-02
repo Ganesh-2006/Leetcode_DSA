@@ -32,4 +32,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0051-n-queens](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0052-n-queens-ii) |
+## Linked List
+|  |
+| ------- |
+| [0021-merge-two-sorted-lists](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0021-merge-two-sorted-lists) |
+## Recursion
+|  |
+| ------- |
+| [0021-merge-two-sorted-lists](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0021-merge-two-sorted-lists) |
 <!---LeetCode Topics End-->
