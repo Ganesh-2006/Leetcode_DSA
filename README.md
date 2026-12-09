@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0162-find-peak-element) |
 | [0189-rotate-array](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0189-rotate-array) |
 | [0213-house-robber-ii](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0213-house-robber-ii) |
+| [2007-find-original-array-from-doubled-array](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/2007-find-original-array-from-doubled-array) |
 | [2256-minimum-average-difference](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/2256-minimum-average-difference) |
 ## Dynamic Programming
 |  |
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [2007-find-original-array-from-doubled-array](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/2007-find-original-array-from-doubled-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/3723-maximize-sum-of-squares-of-digits) |
 ## Backtracking
@@ -53,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0142-linked-list-cycle-ii) |
+| [2007-find-original-array-from-doubled-array](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/2007-find-original-array-from-doubled-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -76,4 +79,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/2256-minimum-average-difference) |
+## Sorting
+|  |
+| ------- |
+| [2007-find-original-array-from-doubled-array](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/2007-find-original-array-from-doubled-array) |
 <!---LeetCode Topics End-->
