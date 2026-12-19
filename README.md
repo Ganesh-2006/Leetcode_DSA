@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0162-find-peak-element) |
 | [0189-rotate-array](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0189-rotate-array) |
 | [0213-house-robber-ii](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0213-house-robber-ii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2007-find-original-array-from-doubled-array](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/2007-find-original-array-from-doubled-array) |
 | [2256-minimum-average-difference](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/2295-replace-elements-in-an-array) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0189-rotate-array](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0189-rotate-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -81,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Prefix Sum
 |  |
