@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2007-find-original-array-from-doubled-array](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/2007-find-original-array-from-doubled-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/3487-maximum-unique-subarray-sum-after-deletion) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/3723-maximize-sum-of-squares-of-digits) |
 ## Backtracking
 |  |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2007-find-original-array-from-doubled-array](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/2007-find-original-array-from-doubled-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/2295-replace-elements-in-an-array) |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/3487-maximum-unique-subarray-sum-after-deletion) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Two Pointers
 |  |
 | ------- |
@@ -85,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -93,8 +96,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2007-find-original-array-from-doubled-array](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/2007-find-original-array-from-doubled-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Simulation
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/2295-replace-elements-in-an-array) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
