@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0051-n-queens) |
 | [0118-pascals-triangle](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0119-pascals-triangle-ii) |
+| [0137-single-number-ii](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0137-single-number-ii) |
 | [0162-find-peak-element](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0162-find-peak-element) |
 | [0189-rotate-array](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0189-rotate-array) |
 | [0213-house-robber-ii](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0213-house-robber-ii) |
@@ -105,4 +106,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0137-single-number-ii](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0137-single-number-ii) |
 <!---LeetCode Topics End-->
