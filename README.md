@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0141-linked-list-cycle](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0142-linked-list-cycle-ii) |
 | [2007-find-original-array-from-doubled-array](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/2007-find-original-array-from-doubled-array) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -163,4 +165,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1510-stone-game-iv](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/1510-stone-game-iv) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
