@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0042-trapping-rain-water) |
 | [0118-pascals-triangle](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0119-pascals-triangle-ii) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0042-trapping-rain-water) |
 | [0141-linked-list-cycle](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0142-linked-list-cycle-ii) |
@@ -106,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0005-longest-palindromic-substring) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -169,4 +172,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
