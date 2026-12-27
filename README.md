@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0054-spiral-matrix) |
 | [0118-pascals-triangle](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0119-pascals-triangle-ii) |
 | [0137-single-number-ii](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0137-single-number-ii) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0054-spiral-matrix) |
 | [2295-replace-elements-in-an-array](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/2295-replace-elements-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/3894-traffic-signal-color) |
 ## Counting
@@ -200,4 +202,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
