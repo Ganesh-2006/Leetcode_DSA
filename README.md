@@ -27,11 +27,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0119-pascals-triangle-ii) |
 | [0213-house-robber-ii](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0213-house-robber-ii) |
+| [1510-stone-game-iv](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/1510-stone-game-iv) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Math
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0189-rotate-array) |
+| [1510-stone-game-iv](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/1510-stone-game-iv) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3894-traffic-signal-color](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/3894-traffic-signal-color) |
 ## Greedy
@@ -134,4 +136,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0042-trapping-rain-water) |
+## Minimax
+|  |
+| ------- |
+| [1510-stone-game-iv](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/1510-stone-game-iv) |
+## Game Theory
+|  |
+| ------- |
+| [1510-stone-game-iv](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/1510-stone-game-iv) |
+## Nim Game
+|  |
+| ------- |
+| [1510-stone-game-iv](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/1510-stone-game-iv) |
+## Sprague–Grundy Theorem
+|  |
+| ------- |
+| [1510-stone-game-iv](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/1510-stone-game-iv) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [1510-stone-game-iv](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/1510-stone-game-iv) |
 <!---LeetCode Topics End-->
