@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0054-spiral-matrix) |
+| [0056-merge-intervals](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0056-merge-intervals) |
 | [0118-pascals-triangle](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0119-pascals-triangle-ii) |
 | [0137-single-number-ii](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0137-single-number-ii) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0018-4sum) |
+| [0056-merge-intervals](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0056-merge-intervals) |
 | [2007-find-original-array-from-doubled-array](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/2007-find-original-array-from-doubled-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Simulation
@@ -203,4 +205,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0054-spiral-matrix) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
