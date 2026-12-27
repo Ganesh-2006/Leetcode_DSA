@@ -8,8 +8,7 @@ int trap(int* height, int heightSize) {
             else
                 ta += lm - height[left];
             left++;
-        } 
-        else{
+        } else{
             if (height[right] >= rm)
                 rm = height[right];
             else
