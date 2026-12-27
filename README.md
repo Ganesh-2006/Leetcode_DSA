@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0007-reverse-integer) |
 | [0048-rotate-image](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0048-rotate-image) |
+| [0050-powx-n](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0189-rotate-array) |
 | [1510-stone-game-iv](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/1510-stone-game-iv) |
 | [1563-stone-game-v](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/1563-stone-game-v) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0021-merge-two-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0025-reverse-nodes-in-k-group) |
+| [0050-powx-n](https://github.com/Ganesh-2006/Leetcode_DSA/tree/master/0050-powx-n) |
 ## Hash Table
 |  |
 | ------- |
